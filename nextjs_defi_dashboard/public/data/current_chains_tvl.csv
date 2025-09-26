@@ -1,0 +1,376 @@
+name,type,tvl,symbol,category
+Harmony,Chain,1329524.6200751867,ONE,Blockchain
+Aurora,Chain,9993138.163031843,AURORA,Blockchain
+Ink,Chain,8584541.648680167,,Blockchain
+Etherlink,Chain,68255232.34754835,,Blockchain
+Mantle,Chain,352516070.2749715,MNT,Blockchain
+X Layer,Chain,28035346.22732279,,Blockchain
+Corn,Chain,30869022.279210422,,Blockchain
+Moonbeam,Chain,8371486.723007016,GLMR,Blockchain
+TAC,Chain,169036421.60446447,TAC,Blockchain
+Celo,Chain,74010068.24176458,CELO,Blockchain
+Sonic,Chain,547872072.1114371,S,Blockchain
+Kava,Chain,122506531.36038741,KAVA,Blockchain
+XDC,Chain,23718606.280658606,XDC,Blockchain
+Fraxtal,Chain,132230697.18492931,FXTL,Blockchain
+Hyperliquid L1,Chain,7156830585.691206,HYPE,Blockchain
+xDai,Chain,359398529.86209947,GNO,Blockchain
+Taiko,Chain,3899870.598375074,,Blockchain
+Avalanche,Chain,3235184031.5510745,AVAX,Blockchain
+Fantom,Chain,16503426.074278003,FTM,Blockchain
+Optimism,Chain,576573840.637559,OP,Blockchain
+Plume Mainnet,Chain,638946750.8581554,PLUME,Blockchain
+Binance,Chain,11756067723.225225,BNB,Blockchain
+Base,Chain,6791266622.491393,,Blockchain
+Arbitrum,Chain,4477082803.552285,ARB,Blockchain
+Ethereum,Chain,199532034918.14917,ETH,Blockchain
+Polygon,Chain,1274373847.1468294,POL,Blockchain
+zkSync Era,Chain,50651012.000963144,ZK,Blockchain
+Katana,Chain,1072195694.3189846,,Blockchain
+Heco,Chain,97572.73069915854,HT,Blockchain
+CORE,Chain,470077469.2598219,CORE,Blockchain
+Polygon zkEVM,Chain,2901288.1003044853,,Blockchain
+Telos,Chain,10175020.84187516,TLOS,Blockchain
+RSK,Chain,260274266.09180817,RBTC,Blockchain
+ZetaChain,Chain,11023635.954415888,ZETA,Blockchain
+Bittorrent,Chain,382456.0087692629,BTT,Blockchain
+Blast,Chain,74017206.57384625,,Blockchain
+ThunderCore,Chain,490020.20633705484,TT,Blockchain
+Fuse,Chain,750191.9500376685,FUSE,Blockchain
+Linea,Chain,2230796866.763464,,Blockchain
+Hemi,Chain,839741653.202955,,Blockchain
+Boba_Bnb,Chain,14.99856755903242,,Blockchain
+HAQQ,Chain,3210050.6178596187,ISLM,Blockchain
+Palm,Chain,552.0363990249975,,Blockchain
+Scroll,Chain,674968665.7237161,,Blockchain
+Moonriver,Chain,3391390.873397331,MOVR,Blockchain
+Europa,Chain,499264.5711875825,,Blockchain
+Metis,Chain,35803757.5913827,METIS,Blockchain
+OKExChain,Chain,2797069.309884622,OKT,Blockchain
+Arbitrum Nova,Chain,852218.5047688726,,Blockchain
+Boba,Chain,3885397.9758331245,BOBA,Blockchain
+Filecoin,Chain,141261208.92423528,FIL,Blockchain
+Conflux,Chain,20789969.78667717,CFX,Blockchain
+Cronos,Chain,860806948.561847,CRO,Blockchain
+Oasis,Chain,307966.0735412875,ROSE,Blockchain
+Velas,Chain,549176.729667573,VLX,Blockchain
+Solana,Chain,28128502901.27234,SOL,Blockchain
+Manta,Chain,16837806.167112943,MANTA,Blockchain
+Zircuit,Chain,60608726.984455235,ZRC,Blockchain
+HashKey Chain,Chain,9064094.20727469,HSK,Blockchain
+EthereumClassic,Chain,363017.78689122887,ETC,Blockchain
+Doge,Chain,22093910.407635704,DOGE,Blockchain
+Litecoin,Chain,2573090.0623163865,LTC,Blockchain
+IoTeX,Chain,26435864.329173815,IOTX,Blockchain
+Kucoin,Chain,1632046.6891521884,KCS,Blockchain
+Bitcoin,Chain,10531172581.720001,BTC,Blockchain
+Wanchain,Chain,5514460.497887563,WAN,Blockchain
+Terra,Chain,1049303.3571582362,LUNC,Blockchain
+Ontology,Chain,7208422.961751003,ONT,Blockchain
+OntologyEVM,Chain,4333.660631039607,ONG,Blockchain
+Op_Bnb,Chain,17517604.464779325,,Blockchain
+Aptos,Chain,1267925470.656464,APT,Blockchain
+Ronin,Chain,56438213.15587691,RON,Blockchain
+Evmos,Chain,310979.5625616966,EVMOS,Blockchain
+Canto,Chain,4043019.877240112,CANTO,Blockchain
+Astar,Chain,16128536.216990814,ASTR,Blockchain
+Unichain,Chain,577236589.9064736,-,Blockchain
+Energi,Chain,348977.373908473,NRG,Blockchain
+Flare,Chain,182962166.43251052,FLR,Blockchain
+Hedera,Chain,224662193.67461333,HBAR,Blockchain
+Songbird,Chain,1253665.9391314085,SGB,Blockchain
+Klaytn,Chain,77966446.2838379,KLAY,Blockchain
+Bifrost Network,Chain,38216117.83012129,BFC,Blockchain
+Cosmos,Chain,17957331.6785631,ATOM,Blockchain
+Polkadot,Chain,17365.810723931216,DOT,Blockchain
+Flow,Chain,122482239.8804681,FLOW,Blockchain
+Eclipse,Chain,9130353.384206885,,Blockchain
+Horizen EON,Chain,11485.753498752982,ZEN,Blockchain
+Zilliqa,Chain,1306236.0260755909,ZIL,Blockchain
+NEO,Chain,21757796.01920052,NEO,Blockchain
+Secret,Chain,7550457.549859602,SCRT,Blockchain
+Berachain,Chain,909296405.2946596,BERA,Blockchain
+Lisk,Chain,27085504.84247255,LSK,Blockchain
+Mode,Chain,421937538.0328703,MODE,Blockchain
+Sei,Chain,583841535.6022165,SEI,Blockchain
+Saga,Chain,9295212.373042407,SAGA,Blockchain
+BOB,Chain,270672587.85217494,,Blockchain
+Bitgert,Chain,0.1807520476687506,BRISE,Blockchain
+Sifchain,Chain,3991.294054509682,EROWAN,Blockchain
+Algorand,Chain,146308294.76393658,ALGO,Blockchain
+Elastos,Chain,1207427.9026519314,ELA,Blockchain
+REI,Chain,6896.888459260618,REI,Blockchain
+Astar zkEVM,Chain,20619.82499632299,,Blockchain
+Immutable zkEVM,Chain,13640309.795918362,IMX,Blockchain
+ApeChain,Chain,23752548.64368888,APE,Blockchain
+Rollux,Chain,22217972.92767032,,Blockchain
+IOTA EVM,Chain,5647907.338600311,IOTA,Blockchain
+World Chain,Chain,148610487.99215028,WLD,Blockchain
+Nuls,Chain,2671706.0,NULS,Blockchain
+Osmosis,Chain,62294935.7024506,OSMO,Blockchain
+Shibarium,Chain,1385740.0332731765,,Blockchain
+Ripple,Chain,101842679.37640627,XRP,Blockchain
+Bitcoincash,Chain,8862724.760556847,BCH,Blockchain
+Thorchain,Chain,77777647.91685763,RUNE,Blockchain
+Terra2,Chain,7888082.397202487,LUNA,Blockchain
+Q Protocol,Chain,80132.60899723721,QGOV,Blockchain
+Neon,Chain,295893.5190014498,NEON,Blockchain
+Tron,Chain,6174155537.224165,TRON,Blockchain
+Archway,Chain,430415.33742833626,ARCH,Blockchain
+Injective,Chain,76281505.5095084,INJ,Blockchain
+Sui,Chain,2746301092.3032994,SUI,Blockchain
+Stellar,Chain,140610535.63883102,XLM,Blockchain
+Icon,Chain,19033183.6864516,ICX,Blockchain
+Karura,Chain,2419196.798730204,KAR,Blockchain
+Tezos,Chain,43647394.77466345,XTZ,Blockchain
+Wax,Chain,886021.4538238897,WAXP,Blockchain
+EOS,Chain,352363866.8683325,EOS,Blockchain
+Meter,Chain,1100476.1195910953,MTRG,Blockchain
+Near,Chain,318594732.9785275,NEAR,Blockchain
+Neutron,Chain,68120800.87577315,,Blockchain
+DFS Network,Chain,4646146.675577714,,Blockchain
+Waves,Chain,25563133.40696413,WAVES,Blockchain
+UNIT0,Chain,974403.167440273,UNIT0,Blockchain
+Shiden,Chain,26885.623867572922,SDN,Blockchain
+EnergyWeb,Chain,182487.94443550287,EWT,Blockchain
+GoChain,Chain,7077.4118871707415,GO,Blockchain
+TomoChain,Chain,4542270.754451601,VIC,Blockchain
+Persistence,Chain,306976.6763266289,XPRT,Blockchain
+Kardia,Chain,123573.90655136023,KAI,Blockchain
+EthereumPoW,Chain,64984.694211953116,ETHW,Blockchain
+Radix,Chain,7301534.990536866,XRD,Blockchain
+Dogechain,Chain,2701194.390938482,DG,Blockchain
+Milkomeda,Chain,10.71933078388454,,Blockchain
+Cardano,Chain,333979721.4369436,ADA,Blockchain
+smartBCH,Chain,734476.05550504,BCH,Blockchain
+Juno,Chain,387212.6833281734,JUNO,Blockchain
+Elrond,Chain,64815025.32208278,EGLD,Blockchain
+Nibiru,Chain,2346613.525287885,NIBI,Blockchain
+Step,Chain,50549.32384063009,SPEX,Blockchain
+Mixin,Chain,117654214.29073212,XIN,Blockchain
+Everscale,Chain,456826.0,EVER,Blockchain
+VeChain,Chain,152199476.1580396,VET,Blockchain
+GodwokenV1,Chain,1566067.343625932,,Blockchain
+Godwoken,Chain,65663.63933952781,,Blockchain
+Callisto,Chain,3627.5491467818983,CLO,Blockchain
+Stacks,Chain,179389118.44663018,STX,Blockchain
+CSC,Chain,805853.7088113705,CET,Blockchain
+inEVM,Chain,20331.737125317868,,Blockchain
+Ergo,Chain,2960752.9435484335,ERG,Blockchain
+Nahmii,Chain,88956.56133602007,NII,Blockchain
+DefiChain,Chain,2319414.807863907,DFI,Blockchain
+Theta,Chain,937247.3915192925,THETA,Blockchain
+MultiVAC,Chain,271500.8731840731,MTV,Blockchain
+Equilibrium,Chain,1134428.7005913283,EQ,Blockchain
+Acala,Chain,26190179.6967871,ACA,Blockchain
+Proton,Chain,65817102.62454701,XPR,Blockchain
+Kadena,Chain,722834.9521360177,KDA,Blockchain
+Kujira,Chain,2642005.8963510906,KUJI,Blockchain
+Vite,Chain,5040277.700221828,VITE,Blockchain
+Morph,Chain,31385895.07236143,-,Blockchain
+Goat,Chain,263289771.32652932,,Blockchain
+Cronos zkEVM,Chain,23670739.770421788,,Blockchain
+zkLink,Chain,428162.67756705347,ZKL,Blockchain
+BSquared,Chain,549802592.431854,,Blockchain
+Merlin,Chain,237192399.31564656,,Blockchain
+Abstract,Chain,20154088.361587882,,Blockchain
+Soneium,Chain,78713006.9143874,,Blockchain
+Gravity,Chain,3932501.84853812,G,Blockchain
+Bahamut,Chain,123529963.0393389,FTN,Blockchain
+TON,Chain,327268915.7479344,TON,Blockchain
+DFK,Chain,2213956.837069435,JEWEL,Blockchain
+Pokt,Chain,62149.6599832037,POKT,Blockchain
+Zora,Chain,88773.80648786086,,Blockchain
+Milkomeda A1,Chain,1145.6817721721031,,Blockchain
+Findora,Chain,57369.6399852448,FRA,Blockchain
+Hydra,Chain,19247.790503329375,HYDRA,Blockchain
+Bifrost,Chain,106297618.75558567,BNC,Blockchain
+Coti,Chain,517693.8650019529,COTI,Blockchain
+Lachain,Chain,16594.941282288648,LA,Blockchain
+Obyte,Chain,365117.3558601873,GBYTE,Blockchain
+REIchain,Chain,6273.779819756098,,Blockchain
+SXnetwork,Chain,1775.9967704270277,SX,Blockchain
+Chihuahua,Chain,133551.14061632703,HUAHUA,Blockchain
+Migaloo,Chain,36162.34732352387,WHALE,Blockchain
+LUKSO,Chain,1339574.8930722747,LYX,Blockchain
+Odyssey,Chain,741096.3158831667,DIONE,Blockchain
+Pulse,Chain,275617912.84753084,PLS,Blockchain
+ICP,Chain,34364701.74358324,ICP,Blockchain
+Ultron,Chain,331518.53801849124,ULX,Blockchain
+Kroma,Chain,339177.89544711995,KRO,Blockchain
+Zkfair,Chain,116553.29481676787,,Blockchain
+WEMIX,Chain,14996739.267491393,WEMIX,Blockchain
+Kintsugi,Chain,216864.99686862,KINT,Blockchain
+Chiliz,Chain,6839244.213851214,CHZ,Blockchain
+Omax,Chain,79681.6108639637,OMAX,Blockchain
+DChain,Chain,29846.354187549518,,Blockchain
+Bitkub,Chain,3727157.341217919,KUB,Blockchain
+Ancient8,Chain,185502.12294317692,,Blockchain
+LightLink,Chain,1129231.9294643765,,Blockchain
+ShimmerEVM,Chain,659463.4141634754,SMR,Blockchain
+Loop,Chain,102903.16222539949,LOOP,Blockchain
+Carbon,Chain,795665.6649617804,SWTH,Blockchain
+Starcoin,Chain,541769.3999581093,STC,Blockchain
+Tombchain,Chain,425297.7056113599,TOMB,Blockchain
+Crescent,Chain,55579.77213905445,CRE,Blockchain
+Vision,Chain,3864920.517645641,VS,Blockchain
+Interlay,Chain,607964.1776213524,INTR,Blockchain
+Pego,Chain,47690.19904164177,PG,Blockchain
+FunctionX,Chain,233331.64160267383,FX,Blockchain
+Botanix,Chain,18872277.7328512,,Blockchain
+Plasma,Chain,110.20230828336467,XPL,Blockchain
+Lens,Chain,507050.61509820225,-,Blockchain
+Redbelly,Chain,494325.5132931712,RBNT,Blockchain
+Dymension,Chain,2868375.6395324157,DYM,Blockchain
+Umee,Chain,1490660.274214718,UX,Blockchain
+BandChain,Chain,643005.2989042412,BAND,Blockchain
+Celestia,Chain,1881307.15069272,TIA,Blockchain
+dYdX,Chain,262168172.53211036,dYdX,Blockchain
+Comdex,Chain,16432.606150691565,CMDX,Blockchain
+Sommelier,Chain,4835.843485203774,SOMM,Blockchain
+Stargaze,Chain,134934.75755193608,STARS,Blockchain
+Reya Network,Chain,26654114.661865577,,Blockchain
+Xai,Chain,243993.60160086228,XAI,Blockchain
+Superposition,Chain,309322.93867387075,,Blockchain
+EDU Chain,Chain,13009421.373885468,EDU,Blockchain
+Rari,Chain,20623.030624291372,,Blockchain
+DuckChain,Chain,70501.247943133,,Blockchain
+Sanko,Chain,55265.8277719462,DMT,Blockchain
+Starknet,Chain,151010013.48512006,STRK,Blockchain
+Map,Chain,12435807.608732177,MAP,Blockchain
+ALV,Chain,5316.536652128569,ALV,Blockchain
+Libre,Chain,165243.100048,LIBRE,Blockchain
+Orai,Chain,2060103.9152635988,ORAI,Blockchain
+Dexalot,Chain,4164302.40375497,ALOT,Blockchain
+Darwinia,Chain,5088.229544682438,RING,Blockchain
+Crab,Chain,138311.50316603796,CRAB,Blockchain
+Rangers,Chain,1085002.8930957264,RPG,Blockchain
+Sophon,Chain,13367375.091731066,SOPH,Blockchain
+Babylon Genesis,Chain,16753489.087723225,BABY,Blockchain
+WINR,Chain,870116.711165584,WINR,Blockchain
+Polynomial,Chain,3468012.534810072,,Blockchain
+EOS EVM,Chain,126094.97191036366,,Blockchain
+Quicksilver,Chain,147727.23327945807,QCK,Blockchain
+Oasys,Chain,1960690.5915820675,OAS,Blockchain
+ENULS,Chain,3490.2600090737774,,Blockchain
+Hydra Chain,Chain,27791.38978849168,HYDRA,Blockchain
+Grove,Chain,16744.41272200778,GRV,Blockchain
+Story,Chain,137833519.7315958,IP,Blockchain
+XPLA,Chain,531200.1332551513,XPLA,Blockchain
+Onus,Chain,611107.4862686304,ONUS,Blockchain
+Swellchain,Chain,59494731.56701337,,Blockchain
+Concordium,Chain,752.6940707951229,CCD,Blockchain
+Tenet,Chain,119.67330218691598,TENET,Blockchain
+Bitlayer,Chain,241661066.54167712,,Blockchain
+Mint,Chain,66456.01995660052,,Blockchain
+Superseed,Chain,689580.8410976359,SUPR,Blockchain
+Taraxa,Chain,778391.243078294,TARA,Blockchain
+Alephium,Chain,2681782.4356785957,ALPH,Blockchain
+Aura Network,Chain,38338.28236406963,AURA,Blockchain
+HydraDX,Chain,338048752.58138835,HDX,Blockchain
+MVC,Chain,144260.97559144162,SPACE,Blockchain
+Beam,Chain,2653316.4811905455,MC,Blockchain
+NOS,Chain,564415.9072338181,,Blockchain
+RENEC,Chain,164572.1045625999,RENEC,Blockchain
+Nolus,Chain,803427.7350408548,NLS,Blockchain
+Elysium,Chain,228181.82205088687,,Blockchain
+Degen,Chain,222473.28022582468,DEGEN,Blockchain
+Mayachain,Chain,8362760.530145632,CACAO,Blockchain
+Dash,Chain,80346.538211152,DASH,Blockchain
+Bostrom,Chain,9513.180219829243,BOOT,Blockchain
+Chainflip,Chain,10727757.105523422,FLIP,Blockchain
+FSC,Chain,10252990.68663162,FON,Blockchain
+Supra,Chain,2664033.9616920636,SUPRA,Blockchain
+Newton,Chain,1142417.8627299105,AB,Blockchain
+Sapphire,Chain,2164663.2533381544,ROSE,Blockchain
+JBC,Chain,9898.141796155052,JBC,Blockchain
+BounceBit,Chain,2817258.1533235637,BB,Blockchain
+exSat,Chain,1116.5781547000001,,Blockchain
+AILayer,Chain,137650910.67213005,,Blockchain
+MilkyWay Rollup,Chain,1082614.6114429072,MILK,Blockchain
+Milkyway,Chain,3212411.1500364314,MILK,Blockchain
+Cyber,Chain,5724582.076792418,,Blockchain
+Fluence,Chain,3540696.5990269133,FLT,Blockchain
+Swan,Chain,14537.217368693531,SWAN,Blockchain
+BEVM,Chain,708165.2298803808,,Blockchain
+AirDAO,Chain,154734.8202860879,AMB,Blockchain
+Areon Network,Chain,18001.496564100722,AREA,Blockchain
+Manta Atlantic,Chain,4653.8496688144005,MANTA,Blockchain
+Bitrock,Chain,58569.5411562494,BROCK,Blockchain
+Naka,Chain,152600.14686970072,,Blockchain
+DeFiVerse,Chain,433374.0974412198,,Blockchain
+K2,Chain,6781666.859737682,,Blockchain
+DeFiChain EVM,Chain,94147.58266053037,,Blockchain
+Echelon Chain,Chain,3994795.939128737,,Blockchain
+RSS3,Chain,257360.22619582305,RSS3,Blockchain
+Prom,Chain,1153307.1384260366,PROM,Blockchain
+SatoshiVM,Chain,411638.0897582081,,Blockchain
+Venom,Chain,103913823.12985255,VENOM,Blockchain
+Planq,Chain,13037.917969296728,PLQ,Blockchain
+LaChain Network,Chain,45124.85329660575,LAC,Blockchain
+Endurance,Chain,247229.42204394078,ACE,Blockchain
+Genesys,Chain,86892.91476801102,GSYS,Blockchain
+Polkadex,Chain,72043.04942898818,PDEX,Blockchain
+aelf,Chain,8222167.1780298045,ELF,Blockchain
+Ham,Chain,2929.1674665482674,,Blockchain
+Massa,Chain,47831.02559465489,,Blockchain
+Aeternity,Chain,135.23877060320805,AE,Blockchain
+Saakuru,Chain,126852.09052234939,,Blockchain
+Neo X Mainnet,Chain,21578.136556020916,-,Blockchain
+IDEX,Chain,1069136.2801468966,IDEX,Blockchain
+Electroneum,Chain,370716.186141563,ETN,Blockchain
+HeLa,Chain,547301.7728750679,HELA,Blockchain
+Matchain,Chain,96316.1987942209,,Blockchain
+Shape,Chain,109666.0425620822,,Blockchain
+Fuel,Chain,10089443.27751398,,Blockchain
+Asset Chain,Chain,165855.01043380258,,Blockchain
+Shido,Chain,658158.8321699889,SHIDO,Blockchain
+VinuChain,Chain,13851.707693263887,VC,Blockchain
+QL1,Chain,976287.8215407853,,Blockchain
+Vana,Chain,2751139.479368572,VANA,Blockchain
+Agoric,Chain,267748.6637441734,BLD,Blockchain
+Elys,Chain,4061236.6708227014,ELYS,Blockchain
+Kopi,Chain,0.08297440696000001,,Blockchain
+Pryzm,Chain,646582.8434402179,PRYZM,Blockchain
+CrossFi,Chain,65032.78936903808,XFI,Blockchain
+Waterfall,Chain,5.449118622958016,WATER,Blockchain
+Mantra,Chain,819847.3181883234,OM,Blockchain
+Verus,Chain,42883949.82268567,VRSC,Blockchain
+Zero Network,Chain,348780.4573621662,,Blockchain
+Redstone,Chain,41154.3881796303,,Blockchain
+Parex,Chain,79127.31688145449,PRX,Blockchain
+SX Rollup,Chain,58289.83039057046,SX,Blockchain
+Penumbra,Chain,10999.3843775574,UM,Blockchain
+Stratis,Chain,6314915.749687151,STRAX,Blockchain
+Silicon zkEVM,Chain,13935.568856372487,-,Blockchain
+Xphere,Chain,4.935605459110775,XP,Blockchain
+Form Network,Chain,7581.230055640834,,Blockchain
+Movement,Chain,59327596.447277926,MOVE,Blockchain
+MTT Network,Chain,327033.65015803056,MTT,Blockchain
+Qubic,Chain,149891.29078278,QUBIC,Blockchain
+AO,Chain,186880.66484147194,AO,Blockchain
+Moonchain,Chain,7371.502299016834,MXC,Blockchain
+Haven1,Chain,2413844.4664922827,H1,Blockchain
+Aleph Zero EVM,Chain,73.86453665094196,AZERO,Blockchain
+Initia,Chain,13693982.766633658,INIT,Blockchain
+OpenGPU,Chain,117718.76740205135,OGPU,Blockchain
+IOTA,Chain,31308593.197984435,IOTA,Blockchain
+Namada,Chain,2377348.484794792,NAM,Blockchain
+Civitia,Chain,135366.0709564814,,Blockchain
+Inertia,Chain,2117171.060404322,,Blockchain
+Yominet,Chain,2240429.4690565662,,Blockchain
+XRPL EVM,Chain,90143.05203373439,XRP,Blockchain
+Titan,Chain,770913.5793507252,TKX,Blockchain
+XION,Chain,10480.188402138,XION,Blockchain
+soonBase,Chain,563.98360272719,,Blockchain
+Soon Network,Chain,29750.950761193133,SOON,Blockchain
+svmBNB,Chain,28076.81812288084,,Blockchain
+Provenance,Chain,146639384.63485867,HASH,Blockchain
+Eventum,Chain,526017.5720479679,,Blockchain
+Bitcichain,Chain,3870.3997478000356,BITCI,Blockchain
+ENI,Chain,11128109.765306938,ENI,Blockchain
+Somnia,Chain,2023651.2757332714,SOMI,Blockchain
+Camp,Chain,25989.485358995396,,Blockchain
+Gala,Chain,6184117.056738752,GALA,Blockchain
+Chromia,Chain,788631.2375566112,CHR,Blockchain
+Peaq,Chain,2045094.1286857575,PEAQ,Blockchain
