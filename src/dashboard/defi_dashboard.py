@@ -98,7 +98,7 @@ def load_custom_css():
         background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
         padding: 1.5rem;
         border-radius: 15px;
-        border: none;
+        border: 2px solid rgba(255,255,255,0.3);
         box-shadow: 0 10px 25px rgba(0,0,0,0.1);
         color: white;
         margin-bottom: 1rem;
@@ -348,6 +348,15 @@ class DeFiDashboard:
     """
     
     def __init__(self, data_directory="data/processed"):
+        # Ensure we use absolute path relative to the project root
+        import os
+        if not os.path.isabs(data_directory):
+            # Get the directory where this script is located
+            script_dir = os.path.dirname(os.path.abspath(__file__))
+            # Go up two levels to reach project root (script -> dashboard -> src -> project_root)
+            project_root = os.path.dirname(os.path.dirname(script_dir))
+            data_directory = os.path.join(project_root, data_directory)
+        
         self.data_directory = data_directory
         self.data_loaded = False
         
@@ -361,8 +370,14 @@ class DeFiDashboard:
     def load_data(self):
         """Load all CSV data files"""
         try:
+            # Debug information
+            st.sidebar.info(f"🔍 Looking for data in: {self.data_directory}")
+            st.sidebar.info(f"📂 Current working directory: {os.getcwd()}")
+            st.sidebar.info(f"🔗 Data directory exists: {os.path.exists(self.data_directory)}")
+            
             if not os.path.exists(self.data_directory):
                 st.error(f"📁 Data directory not found. Run data_processor.py first.")
+                st.error(f"Expected path: {self.data_directory}")
                 return False
             
             # Load data files with minimal status updates
@@ -404,20 +419,24 @@ class DeFiDashboard:
             col1, col2, col3, col4 = st.columns(4)
             
             with col1:
-                st.metric("💰 Total TVL", f"${summary['total_tvl']/1e9:.1f}B")
+                with st.container(border=True):
+                    st.metric("💰 Total TVL", f"${summary['total_tvl']/1e9:.1f}B")
             
             with col2:
-                st.metric("⛓️ Chains", f"{summary['chains_count']:,}")
+                with st.container(border=True):
+                    st.metric("⛓️ Chains", f"{summary['chains_count']:,}")
             
             with col3:
-                st.metric("🔥 Protocols", f"{summary['defi_protocols_count']:,}")
+                with st.container(border=True):
+                    st.metric("🔥 Protocols", f"{summary['defi_protocols_count']:,}")
             
             with col4:
                 if self.monthly_adoption is not None and not self.monthly_adoption.empty:
                     latest_month = self.monthly_adoption.iloc[-1]
                     growth_rate = ((latest_month['cumulative_total'] - self.monthly_adoption.iloc[-2]['cumulative_total']) / 
                                  self.monthly_adoption.iloc[-2]['cumulative_total'] * 100) if len(self.monthly_adoption) > 1 else 0
-                    st.metric("📈 Growth", f"{growth_rate:.1f}%")
+                    with st.container(border=True):
+                        st.metric("📈 Growth", f"{growth_rate:.1f}%")
     
     def plot_monthly_adoption(self):
         """Plot monthly DeFi adoption trends"""
@@ -752,15 +771,19 @@ class DeFiDashboard:
                 st.plotly_chart(fig, use_container_width=True)
             
             with col2:
-                st.metric("Top 10 Share", f"{top_10_share:.1f}%")
-                st.metric("Top 20 Share", f"{top_20_share:.1f}%")
+                with st.container(border=True):
+                    st.metric("Top 10 Share", f"{top_10_share:.1f}%")
+                with st.container(border=True):
+                    st.metric("Top 20 Share", f"{top_20_share:.1f}%")
                 
                 # Find how many entities hold 50% and 80%
                 entities_50 = len(sorted_data[sorted_data['cumulative_percentage'] <= 50])
                 entities_80 = len(sorted_data[sorted_data['cumulative_percentage'] <= 80])
                 
-                st.metric("Entities for 50% TVL", entities_50)
-                st.metric("Entities for 80% TVL", entities_80)
+                with st.container(border=True):
+                    st.metric("Entities for 50% TVL", entities_50)
+                with st.container(border=True):
+                    st.metric("Entities for 80% TVL", entities_80)
     
     def plot_total_tvl(self):
         """Display TVL metrics"""
@@ -776,15 +799,18 @@ class DeFiDashboard:
         col1, col2, col3 = st.columns(3)
         
         with col1:
-            st.metric("🔗 All Chains", f"${summary['total_tvl']/1e9:.1f}B")
+            with st.container(border=True):
+                st.metric("🔗 All Chains", f"${summary['total_tvl']/1e9:.1f}B")
         
         with col2:
-            st.metric("🔥 DeFi Only", f"${summary['total_defi_protocols_tvl']/1e9:.1f}B")
+            with st.container(border=True):
+                st.metric("🔥 DeFi Only", f"${summary['total_defi_protocols_tvl']/1e9:.1f}B")
         
         with col3:
             if summary['total_tvl'] > 0:
                 defi_ratio = (summary['total_defi_protocols_tvl'] / summary['total_tvl']) * 100
-                st.metric("📊 DeFi Share", f"{defi_ratio:.1f}%")
+                with st.container(border=True):
+                    st.metric("📊 DeFi Share", f"{defi_ratio:.1f}%")
         
         # TVL breakdown visualization
         if summary['total_chains_tvl'] > 0 and summary['total_defi_protocols_tvl'] > 0:
@@ -817,11 +843,15 @@ class DeFiDashboard:
         with st.expander("📋 Data Details"):
             col1, col2 = st.columns(2)
             with col1:
-                st.metric("📅 Updated", summary['timestamp'][:10])
-                st.metric("⛓️ Chains", f"{summary['chains_count']:,}")
+                with st.container(border=True):
+                    st.metric("📅 Updated", summary['timestamp'][:10])
+                with st.container(border=True):
+                    st.metric("⛓️ Chains", f"{summary['chains_count']:,}")
             with col2:
-                st.metric("🔥 Protocols", f"{summary['defi_protocols_count']:,}")
-                st.metric("📊 Avg/Chain", f"${summary['total_chains_tvl']/summary['chains_count']/1e6:.0f}M")
+                with st.container(border=True):
+                    st.metric("🔥 Protocols", f"{summary['defi_protocols_count']:,}")
+                with st.container(border=True):
+                    st.metric("📊 Avg/Chain", f"${summary['total_chains_tvl']/summary['chains_count']/1e6:.0f}M")
     
     def plot_historical_tvl_eras(self):
         """Plot historical DeFi TVL evolution with beautiful visual design"""
@@ -908,7 +938,7 @@ class DeFiDashboard:
                         layer="below"
                     )
                     
-                    # Enhanced era labels with better positioning
+                    # Enhanced era labels with dark theme styling
                     midpoint = row["min"] + (row["max"] - row["min"]) / 2
                     fig.add_annotation(
                         x=midpoint,
@@ -917,12 +947,12 @@ class DeFiDashboard:
                         showarrow=False,
                         font=dict(
                             size=14,
-                            color="#1f2937",
+                            color="#fafafa",
                             family="Inter"
                         ),
                         align="center",
-                        bgcolor="rgba(255, 255, 255, 0.9)",
-                        bordercolor=border_colors.get(era, "rgba(200,200,200,0.6)"),
+                        bgcolor="rgba(30, 30, 46, 0.9)",
+                        bordercolor=border_colors.get(era, "rgba(102, 126, 234, 0.6)"),
                         borderwidth=2,
                         borderpad=8,
                         ax=0,
@@ -985,72 +1015,73 @@ class DeFiDashboard:
                             marker=dict(
                                 size=15,
                                 color="#f59e0b",
-                                symbol="star",
+                                symbol="circle",
                                 line=dict(color="#ffffff", width=2)
                             ),
                             name=title,
+                            showlegend=False,
                             hovertemplate=f"<b>{title}</b><br>" +
                                           f"{desc}<br>" +
                                           f"TVL: ${tvl_val:.1f}B<br>" +
                                           "<extra></extra>"
                         ))
                 
-                # Enhanced layout with modern styling
+                # Enhanced layout with dark styling
                 fig.update_layout(
                     title={
                         'text': "🏛️ <b>The Evolution of DeFi (TVL)</b>",
                         'x': 0.5,
                         'xanchor': 'center',
-                        'font': {'size': 24, 'family': 'Inter', 'color': '#1f2937'}
+                        'font': {'size': 24, 'family': 'Inter', 'color': '#fafafa'}
                     },
                     xaxis=dict(
                         title=dict(
                             text="<b>Timeline</b>",
-                            font=dict(size=16, family="Inter", color="#374151")
+                            font=dict(size=16, family="Inter", color="#e0e0e0")
                         ),
-                        tickfont=dict(size=12, family="Inter", color="#6b7280"),
-                        gridcolor="rgba(156, 163, 175, 0.3)",
+                        tickfont=dict(size=12, family="Inter", color="#b0b0b0"),
+                        gridcolor="rgba(255, 255, 255, 0.1)",
                         showgrid=True,
                         zeroline=False
                     ),
                     yaxis=dict(
                         title=dict(
                             text="<b>Total Value Locked (Billions USD)</b>",
-                            font=dict(size=16, family="Inter", color="#374151")
+                            font=dict(size=16, family="Inter", color="#e0e0e0")
                         ),
-                        tickfont=dict(size=12, family="Inter", color="#6b7280"),
-                        gridcolor="rgba(156, 163, 175, 0.3)",
+                        tickfont=dict(size=12, family="Inter", color="#b0b0b0"),
+                        gridcolor="rgba(255, 255, 255, 0.1)",
                         showgrid=True,
                         zeroline=False,
                         range=[0, ymax * 1.15]
                     ),
                     hovermode="x unified",
-                    template="plotly_white",
+                    template="plotly_dark",
                     height=700,
-                    plot_bgcolor="rgba(249, 250, 251, 0.8)",
-                    paper_bgcolor="rgba(255, 255, 255, 0.95)",
+                    plot_bgcolor="rgba(14, 17, 23, 0.95)",
+                    paper_bgcolor="rgba(14, 17, 23, 0.95)",
                     legend=dict(
                         orientation="h",
                         yanchor="bottom",
                         y=1.08,
                         xanchor="right",
                         x=1,
-                        font=dict(size=12, family="Inter", color="#374151"),
-                        bgcolor="rgba(255, 255, 255, 0.9)",
-                        bordercolor="rgba(156, 163, 175, 0.5)",
+                        font=dict(size=12, family="Inter", color="#e0e0e0"),
+                        bgcolor="rgba(30, 30, 46, 0.9)",
+                        bordercolor="rgba(102, 126, 234, 0.5)",
                         borderwidth=1
                     ),
                     margin=dict(l=80, r=80, t=120, b=80),
-                    font=dict(family="Inter", size=12, color="#374151")
+                    font=dict(family="Inter", size=12, color="#fafafa")
                 )
                 
-                # Add custom range slider
+                # Add custom range slider with dark theme
                 fig.update_layout(
                     xaxis=dict(
                         rangeslider=dict(
                             visible=True,
-                            bgcolor="rgba(249, 250, 251, 0.8)",
-                            bordercolor="rgba(156, 163, 175, 0.5)",
+                            bgcolor="rgba(30, 30, 46, 0.8)",
+                            bordercolor="rgba(102, 126, 234, 0.5)",
                             borderwidth=1,
                             thickness=0.05
                         ),
@@ -1142,35 +1173,39 @@ class DeFiDashboard:
                     col1, col2, col3, col4 = st.columns(4)
                     
                     with col1:
-                        st.metric(
-                            "💰 Current TVL", 
-                            f"${latest_data['tvl_billion']:.1f}B",
-                            delta=f"{tvl_change:+.1f}B ({tvl_change_pct:+.1f}%)",
-                            help="Total Value Locked across all DeFi protocols"
-                        )
+                        with st.container(border=True):
+                            st.metric(
+                                "💰 Current TVL", 
+                                f"${latest_data['tvl_billion']:.1f}B",
+                                delta=f"{tvl_change:+.1f}B ({tvl_change_pct:+.1f}%)",
+                                help="Total Value Locked across all DeFi protocols"
+                            )
                     
                     with col2:
-                        st.metric(
-                            "📅 Last Updated", 
-                            latest_data['date'].strftime("%b %d, %Y"),
-                            help="Latest data point from DefiLlama"
-                        )
+                        with st.container(border=True):
+                            st.metric(
+                                "📅 Last Updated", 
+                                latest_data['date'].strftime("%b %d, %Y"),
+                                help="Latest data point from DefiLlama"
+                            )
                     
                     with col3:
-                        st.metric(
-                            "🏔️ All-Time High", 
-                            f"${peak_tvl:.1f}B",
-                            delta=f"{((latest_data['tvl_billion'] / peak_tvl) - 1) * 100:.1f}% from peak",
-                            help=f"Peak reached on {peak_date.strftime('%b %d, %Y')}"
-                        )
+                        with st.container(border=True):
+                            st.metric(
+                                "🏔️ All-Time High", 
+                                f"${peak_tvl:.1f}B",
+                                delta=f"{((latest_data['tvl_billion'] / peak_tvl) - 1) * 100:.1f}% from peak",
+                                help=f"Peak reached on {peak_date.strftime('%b %d, %Y')}"
+                            )
                     
                     with col4:
                         current_era = latest_data['era']
-                        st.metric(
-                            "🏛️ Current Era", 
-                            current_era.split(' ', 1)[1] if ' ' in current_era else current_era,
-                            help="Current phase of DeFi development"
-                        )
+                        with st.container(border=True):
+                            st.metric(
+                                "🏛️ Current Era", 
+                                current_era.split(' ', 1)[1] if ' ' in current_era else current_era,
+                                help="Current phase of DeFi development"
+                            )
                 
         except requests.exceptions.RequestException as e:
             st.error(f"🌐 API Error: {str(e)}")

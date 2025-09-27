@@ -36,7 +36,7 @@ export function MetricsCard({
     : 'text-gray-500';
 
   return (
-    <Card className="relative overflow-hidden group hover:shadow-xl transition-all duration-300 border-0 bg-gradient-to-br from-white/90 to-white/70 backdrop-blur-sm">
+    <Card className="relative overflow-hidden group hover:shadow-xl transition-all duration-300 border-2 border-gray-200 dark:border-gray-700 hover:border-blue-300 dark:hover:border-blue-600 bg-gradient-to-br from-white/90 to-white/70 backdrop-blur-sm">
       <div className="absolute inset-0 bg-gradient-to-br from-blue-500/10 to-purple-600/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
       
       <CardContent className="p-6 relative z-10">
